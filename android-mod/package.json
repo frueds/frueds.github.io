@@ -1,0 +1,20 @@
+{
+  "name": "granny3-no-root-menu",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:script": "esbuild src/main.js --bundle --platform=neutral --format=iife --target=es2020 --outfile=build/libdp.script.so",
+    "check": "tsc --noEmit --allowJs --checkJs --target es2022 --module nodenext --moduleResolution nodenext --skipLibCheck src/*.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "frida-il2cpp-bridge": "0.14.0",
+    "frida-java-bridge": "7.0.13"
+  },
+  "devDependencies": {
+    "@types/frida-gum": "19.0.3",
+    "esbuild": "0.25.12",
+    "typescript": "5.9.3"
+  }
+}
