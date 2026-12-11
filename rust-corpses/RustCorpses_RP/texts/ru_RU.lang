@@ -1,0 +1,3 @@
+pack.name=Rust Corpses [RP]
+pack.description=Ресурсы Rust Corpses: модель лежащего трупа и текстуры.
+entity.rust:corpse.name=Труп

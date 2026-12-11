@@ -1,0 +1,18 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "rust:corpse",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/rust_corpse"
+      },
+      "geometry": {
+        "default": "geometry.rust_corpse"
+      },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}
