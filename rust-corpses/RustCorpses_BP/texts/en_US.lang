@@ -1,0 +1,3 @@
+pack.name=Rust Corpses [BP]
+pack.description=Rust-style player corpses: no item drops, lootable bodies, 10 minute despawn.
+entity.rust:corpse.name=Corpse

@@ -1,0 +1,3 @@
+pack.name=Rust Corpses [BP]
+pack.description=Трупы игроков в стиле Rust: без выпадения предметов, обыск тел, исчезновение через 10 минут.
+entity.rust:corpse.name=Труп
