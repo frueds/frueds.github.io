@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Rust Furnace (Resources)",
+    "description": "Resource pack for the Rust Furnace addon: custom 3D model, textures, animated fire and Rust-style furnace interface.",
+    "uuid": "f500c4f1-b40e-4363-b835-6af48c719903",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 110]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "e263d2ba-38c6-41a3-8f93-7dc8007e0e4c",
+      "version": [1, 0, 0]
+    }
+  ]
+}
