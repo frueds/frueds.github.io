@@ -1,0 +1,12 @@
+{
+  "resource_pack_name": "rust_furnace",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "rust:sulfur_ore": {
+      "textures": "textures/items/sulfur_ore"
+    },
+    "rust:sulfur": {
+      "textures": "textures/items/sulfur"
+    }
+  }
+}

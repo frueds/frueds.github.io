@@ -1,0 +1,38 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Rust Furnace",
+    "description": "The Furnace from Rust, recreated for Minecraft Bedrock 1.21.111. Smelt ores, burn wood into charcoal, manage fuel and output. §7Requires the Rust Furnace resource pack.",
+    "uuid": "6920f97c-a6d1-49a2-a7bf-bf3b2ad8c790",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 110]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "b025c687-735f-440c-ac0e-525548b1ee51",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "b45bfeee-1cc3-44b4-b776-a91b5c17df64",
+      "entry": "scripts/main.js",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    },
+    {
+      "uuid": "f500c4f1-b40e-4363-b835-6af48c719903",
+      "version": [1, 0, 0]
+    }
+  ]
+}

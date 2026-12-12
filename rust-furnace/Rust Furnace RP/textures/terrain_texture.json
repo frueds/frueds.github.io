@@ -1,0 +1,14 @@
+{
+  "resource_pack_name": "rust_furnace",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "rust:furnace_body": {
+      "textures": "textures/blocks/rust_furnace"
+    },
+    "rust:furnace_fire": {
+      "textures": "textures/blocks/rust_furnace_fire"
+    }
+  }
+}
